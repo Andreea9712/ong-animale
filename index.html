@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suflete Blânde | Asociație pentru Protecția Animalelor</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://jsdelivr.net">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success d-flex align-items-center" href="index.html">
+        <i class="bi bi-heart-pulse-fill me-2 fs-4"></i>
+        <span>Suflete Blânde</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal" aria-controls="meniuPrincipal" aria-expanded="false" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="meniuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#despre">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#campanii">Campanii</a></li>
+          <li class="nav-item"><a class="nav-link" href="#adoptii">Animale adoptate</a></li>
+          <li class="nav-item"><a class="nav-link" href="#implica-te">Cum ajuți</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-light py-4">
+    <div class="container">
+      <h1 class="text-center fw-bold mb-4">Asociația Suflete Blânde – Protecția Animalelor</h1>
+
+      <div id="caruselOng" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#caruselOng" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#caruselOng" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#caruselOng" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#caruselOng" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          <button type="button" data-bs-target="#caruselOng" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+
+        <div class="carousel-inner rounded shadow">
+          <div class="carousel-item active">
+            <img src="images/pisicaadoptata.jpg" class="d-block w-100" alt="Pisică salvată și îngrijită" style="height: 480px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>Pisici salvate</h5>
+              <p>Pisică îngrijită și pregătită pentru adopție în cadrul asociației noastre.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="images/doggo.jpg" class="d-block w-100" alt="Cățel salvat de voluntari" style="height: 480px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>Căței plini de viață</h5>
+              <p>Căței salvați de voluntarii noștri și pregătiți pentru familii iubitoare.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="images/donate.jpg" class="d-block w-100" alt="Donații pentru animale" style="height: 480px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>Donații pentru animale</h5>
+              <p>Susține mișcarea noastră de a oferi o viață nouă fiecărui animal aflat la nevoie.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="images/volunteer.jpg" class="d-block w-100" alt="Voluntari la adăpost" style="height: 480px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>Voluntariat cu suflet</h5>
+              <p>Alătură-te echipei noastre în fiecare weekend pentru plimbări și îngrijire.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="images/catelsoare.jpg" class="d-block w-100" alt="Cățel recuperat la soare" style="height: 480px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h5>Povești cu final fericit</h5>
+              <p>Peste 950 de animale și-au găsit deja un cămin cald și responsabil.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#caruselOng" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Înapoi</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#caruselOng" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Înainte</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+    <section id="despre" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5 col-md-12">
+            <img src="images/volunteer1.jpg" class="img-fluid rounded shadow" alt="Echipa de voluntari Suflete Blânde">
+          </div>
+          <div class="col-lg-7 col-md-12">
+            <h2 class="fw-bold mb-3">Despre noi</h2>
+            <p>Suntem Asociația „Suflete Blânde”, o echipă de voluntari și iubitori de animale din Cluj-Napoca. Activăm de peste 6 ani pentru salvarea, tratarea și găsirea unui cămin pentru câinii și pisicile abandonate.</p>
+            <p>Fiecare caz este tratat cu răbdare și responsabilitate, de la primele îngrijiri medicale până la integrarea într-o familie potrivită.</p>
+
+            <h3 class="h5 fw-bold mt-4">Misiunea noastră</h3>
+            <p>Reducerea abandonului prin campanii de sterilizare gratuită, educație în comunitate și promovarea adopției responsabile.</p>
+
+            <h3 class="h5 fw-bold mt-4">Pe scurt</h3>
+            <ul>
+              <li>peste 950 de animale salvate și adoptate;</li>
+              <li>parteneriate cu 4 cabinete veterinare locale;</li>
+              <li>peste 45 de voluntari activi în fiecare weekend.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="campanii" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-2">Campanii active</h2>
+        <p class="text-center text-muted mb-5">Fiecare contribuție merge direct către hrană, tratamente și adăpost.</p>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 shadow-sm">
+              <img src="images/catelsoare.jpg" class="card-img-top" alt="Operații veterinare" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <div><span class="badge bg-danger mb-2">Urgent</span></div>
+                <h3 class="h5 card-title">Fondul pentru operații</h3>
+                <p class="card-text">Acoperim intervențiile chirurgicale pentru animalele accidentate aduse de pe stradă.</p>
+                <p class="fw-bold text-success mt-auto mb-0">Obiectiv: 5.000 lei</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 shadow-sm">
+              <img src="images/salatratament.jpg" class="card-img-top" alt="Săli pentru tratament" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <div><span class="badge bg-warning text-dark mb-2">În desfășurare</span></div>
+                <h3 class="h5 card-title">Săli pentru tratament</h3>
+                <p class="card-text">Amenajăm două spații de carantină și recuperare pentru puii nou-veniți în adăpost.</p>
+                <p class="fw-bold text-success mt-auto mb-0">Obiectiv: 8.500 lei</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 shadow-sm">
+              <img src="images/donate.jpg" class="card-img-top" alt="Hrană pentru adăpost" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <div><span class="badge bg-success mb-2">Lunar</span></div>
+                <h3 class="h5 card-title">Hrană pentru adăpost</h3>
+                <p class="card-text">Asigurăm hrana zilnică pentru cei peste 80 de câini și pisici aflați în grija noastră.</p>
+                <p class="fw-bold text-success mt-auto mb-0">de la 30 lei / lună</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100 shadow-sm">
+              <img src="images/hands.png" class="card-img-top" alt="Caravana sterilizărilor" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <div><span class="badge bg-primary mb-2">Nou</span></div>
+                <h3 class="h5 card-title">Caravana sterilizărilor</h3>
+                <p class="card-text">Organizăm campanii gratuite de sterilizare în satele din jurul Clujului.</p>
+              <p class="fw-bold text-success mt-auto mb-0">150 lei / animal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="adoptii" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Animale adoptate recent</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/catelmustacios.jpg" class="card-img-top" alt="Bruno" style="height: 250px; object-fit: cover;">
+            <div class="card-body">
+              <h3 class="h5 fw-bold">Bruno</h3>
+              <h4 class="h6 text-muted mb-2">Adoptat în Cluj-Napoca, 2025</h4>
+              <p>Găsit speriat lângă pădurea Hoia, Bruno se bucură acum de o curte mare.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/pisicaadoptata.jpg" class="card-img-top" alt="Luna" style="height: 250px; object-fit: cover;">
+            <div class="card-body">
+              <h3 class="h5 fw-bold">Luna</h3>
+              <h4 class="h6 text-muted mb-2">Adoptată în Florești, 2024</h4>
+              <p>Salvată pe timp de iarnă, Luna și-a găsit rapid o familie iubitoare.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/puffycatel.jpg" class="card-img-top" alt="Max" style="height: 250px; object-fit: cover;">
+            <div class="card-body">
+              <h3 class="h5 fw-bold">Max</h3>
+              <h4 class="h6 text-muted mb-2">Adoptat în Apahida, 2024</h4>
+              <p>Un cățel energic și jucăuș, care merge zilnic în drumeții cu stăpânii săi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="implica-te" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Cum poți ajuta</h2>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <img src="images/animalute8.jpg" class="img-fluid rounded shadow-sm mb-3 w-100" alt="Adoptă" style="height: 180px; object-fit: cover;">
+          <h3 class="h5 fw-bold">1. Adoptă</h3>
+          <p>Vino la adăpost și oferă-i un cămin definitiv unui prieten loial.</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <img src="images/volunteer.jpg" class="img-fluid rounded shadow-sm mb-3 w-100" alt="Voluntar" style="height: 180px; object-fit: cover;">
+          <h3 class="h5 fw-bold">2. Fii voluntar</h3>
+          <p>Ajută-ne la plimbarea câinilor sau la evenimentele de adopție.</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <img src="images/donate.jpg" class="img-fluid rounded shadow-sm mb-3 w-100" alt="Donează" style="height: 180px; object-fit: cover;">
+          <h3 class="h5 fw-bold">3. Donează produse</h3>
+          <p>Avem nevoie de hrană uscată, pături și produse de deparazitare.</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <img src="images/brainstorming.jpg" class="img-fluid rounded shadow-sm mb-3 w-100" alt="Formular 230" style="height: 180px; object-fit: cover;">
+          <h3 class="h5 fw-bold">4. Formularul 230</h3>
+          <p>Redirecționează gratuit 3,5% din impozitul pe venit către asociație.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Contact</h2>
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h3 class="h5 fw-bold">Program vizite</h3>
+          <p class="mb-1"><strong>Luni – Vineri:</strong> 10:00 – 18:00</p>
+          <p class="mb-4"><strong>Sâmbătă – Duminică:</strong> 10:00 – 15:00</p>
+          <h3 class="h5 fw-bold">Date de contact</h3>
+          <p class="mb-1">Str. Lombului nr. 45, Cluj-Napoca</p>
+          <p class="mb-1">0745 112 233</p>
+          <p class="mb-1">contact@sufleteblande.ro</p>
+        </div>
+        <div class="col-md-7">
+          <form class="p-4 bg-light rounded shadow-sm">
+            <div class="mb-3">
+              <label for="nume" class="form-label">Nume</label>
+              <input type="text" class="form-control" id="nume" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="mesaj" class="form-label">Mesaj</label>
+              <textarea class="form-control" id="mesaj" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Trimite mesajul</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h3 class="h5 fw-bold text-success">Suflete Blânde</h3>
+          <p class="text-white-50">Asociație pentru protecția animalelor din Cluj-Napoca.</p>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h5 fw-bold">Date de contact</h3>
+          <p class="text-white-50 mb-1">Str. Lombului nr. 45, Cluj-Napoca</p>
+          <p class="text-white-50 mb-1">0745 112 233</p>
+          <p class="text-white-50 mb-0">contact@sufleteblande.ro</p>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h5 fw-bold">Urmărește-ne</h3>
+          <div class="d-flex gap-3">
+            <a href="https://facebook.com" target="_blank" class="text-white">Facebook</a>
+            <a href="https://instagram.com" target="_blank" class="text-white">Instagram</a>
+            <a href="https://youtube.com" target="_blank" class="text-white">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4 border-secondary">
+      <p class="text-center text-white-50 mb-0">© 2026 Asociația Suflete Blânde. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script><!-- AICI LIPEȘTI SCRIPTUL JS DE PE SITE-UL BOOTSTRAP -->
+</body>
+</html>
